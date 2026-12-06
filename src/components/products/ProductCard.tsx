@@ -39,6 +39,8 @@ export function ProductCard({ product }: ProductCardProps) {
       <div className="flex h-28 items-center justify-center pt-2">
         <ProductThumbnail
           visualId={product.visualId}
+          imageSrc={product.imageSrc}
+          alt={product.name}
           variantId={activeVariantId}
           className="h-24 w-24"
         />

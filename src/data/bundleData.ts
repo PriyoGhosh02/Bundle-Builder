@@ -1,3 +1,4 @@
+import wyzeCamV4Image from '../assets/Wyze Cam Pan v3.png';
 import type { BundlePlan, BundleProduct, StepConfig } from '../types/bundle';
 
 export const BUNDLE_STEPS: StepConfig[] = [
@@ -42,6 +43,7 @@ export const BUNDLE_PRODUCTS: BundleProduct[] = [
     name: 'Wyze Cam v4',
     description: 'The clearest Wyze Cam ever made.',
     visualId: 'cam-v4',
+    imageSrc: wyzeCamV4Image,
     discountLabel: 'Save 22%',
     unitPrice: 27.98,
     compareAtUnitPrice: 35.98,

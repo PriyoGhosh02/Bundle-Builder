@@ -25,6 +25,7 @@ export interface BundleProduct {
   name: string;
   description: string;
   visualId: ProductVisualId;
+  imageSrc?: string;
   discountLabel?: string;
   unitPrice: number;
   compareAtUnitPrice?: number;

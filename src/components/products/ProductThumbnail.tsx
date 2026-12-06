@@ -2,6 +2,8 @@ import type { ProductVisualId } from '../../types/bundle';
 
 interface ProductThumbnailProps {
   visualId: ProductVisualId;
+  imageSrc?: string;
+  alt?: string;
   variantId?: string;
   className?: string;
 }
@@ -22,9 +24,21 @@ function getBodyColors(variantId?: string): {
 
 export function ProductThumbnail({
   visualId,
+  imageSrc,
+  alt = '',
   variantId,
   className = 'h-20 w-20',
 }: ProductThumbnailProps) {
+  if (imageSrc) {
+    return (
+      <img
+        src={imageSrc}
+        alt={alt}
+        className={`${className} object-contain`}
+      />
+    );
+  }
+
   const { shell, shade, stroke } = getBodyColors(variantId);
 
   switch (visualId) {

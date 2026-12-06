@@ -52,6 +52,8 @@ export function ProductInfoModal() {
         <div className="my-4 flex justify-center rounded-xl bg-slate-50 py-6">
           <ProductThumbnail
             visualId={activeInfoProduct.visualId}
+            imageSrc={activeInfoProduct.imageSrc}
+            alt={activeInfoProduct.name}
             variantId={activeVariantId}
             className="h-28 w-28"
           />

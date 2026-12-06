@@ -100,6 +100,8 @@ export function ReviewPanel() {
                             <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-md bg-white p-0.5 shadow-2xs">
                               <ProductThumbnail
                                 visualId={product.visualId}
+                                imageSrc={product.imageSrc}
+                                alt={product.name}
                                 variantId={variantId}
                                 className="h-7 w-7"
                               />
