@@ -24,8 +24,8 @@ export function QuantityStepper({
 
   const buttonClass =
     size === 'sm'
-      ? 'flex h-5 w-5 items-center justify-center rounded-full border border-slate-200 bg-white text-slate-500 transition-colors hover:border-indigo-400 hover:text-indigo-600 disabled:cursor-not-allowed disabled:opacity-40'
-      : 'flex h-6 w-6 items-center justify-center rounded-full border border-slate-200 bg-white text-slate-600 transition-colors hover:border-indigo-400 hover:text-indigo-600 disabled:cursor-not-allowed disabled:opacity-40';
+      ? 'flex h-5 w-5 items-center justify-center rounded bg-[#f1f5f9] text-slate-600 transition-colors hover:bg-indigo-50 hover:text-[#4f46e5] disabled:cursor-not-allowed disabled:bg-slate-100/70 disabled:text-slate-300'
+      : 'flex h-6 w-6 items-center justify-center rounded bg-[#f1f5f9] text-slate-600 transition-colors hover:bg-indigo-50 hover:text-[#4f46e5] disabled:cursor-not-allowed disabled:bg-slate-100/70 disabled:text-slate-300';
 
   return (
     <div className="inline-flex items-center gap-1.5" role="group" aria-label={`Quantity for ${productName}`}>

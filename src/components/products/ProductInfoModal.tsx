@@ -1,6 +1,7 @@
 import { X } from 'lucide-react';
 import { useBundle } from '../../hooks/useBundle';
 import { formatCurrency } from '../../utils/pricing';
+import { getProductImageSrc } from '../../utils/product';
 import { ProductThumbnail } from './ProductThumbnail';
 
 export function ProductInfoModal() {
@@ -52,7 +53,7 @@ export function ProductInfoModal() {
         <div className="my-4 flex justify-center rounded-xl bg-slate-50 py-6">
           <ProductThumbnail
             visualId={activeInfoProduct.visualId}
-            imageSrc={activeInfoProduct.imageSrc}
+            imageSrc={getProductImageSrc(activeInfoProduct, activeVariantId)}
             alt={activeInfoProduct.name}
             variantId={activeVariantId}
             className="h-28 w-28"

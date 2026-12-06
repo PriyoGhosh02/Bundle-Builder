@@ -77,8 +77,8 @@ function StepSection({
           </span>
         </div>
 
-        <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#4f46e5]">
-          {isExpanded && selectedCount > 0 ? <span>{selectedCount} selected</span> : null}
+        <span className="inline-flex shrink-0 items-center gap-1.5 text-xs font-semibold text-[#4f46e5]">
+          {selectedCount > 0 ? <span>{selectedCount} selected</span> : null}
           {isExpanded ? (
             <ChevronUp className="h-4 w-4" aria-hidden="true" />
           ) : (
@@ -145,16 +145,22 @@ function StepSection({
               })}
             </div>
           ) : (
-            <div
-              className={
-                step.id === 'cameras'
-                  ? 'grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-5'
-                  : 'grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4'
-              }
-            >
-              {stepProducts.map((product) => (
-                <ProductCard key={product.id} product={product} />
-              ))}
+            <div className="grid grid-cols-1 gap-3 md:grid-cols-2">
+              {stepProducts.map((product, index) => {
+                const isOddLastItem =
+                  stepProducts.length % 2 === 1 && index === stepProducts.length - 1;
+                return (
+                  <ProductCard
+                    key={product.id}
+                    product={product}
+                    className={
+                      isOddLastItem
+                        ? 'md:col-span-2 md:mx-auto md:w-[calc(50%-0.375rem)]'
+                        : ''
+                    }
+                  />
+                );
+              })}
             </div>
           )}
 

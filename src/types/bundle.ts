@@ -16,6 +16,7 @@ export interface ProductVariant {
   id: string;
   label: string;
   swatchHex: string;
+  imageSrc?: string;
 }
 
 export interface BundleProduct {

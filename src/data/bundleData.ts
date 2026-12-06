@@ -1,4 +1,16 @@
-import wyzeCamV4Image from '../assets/Wyze Cam Pan v3.png';
+import wyzeBatteryCamProBlack from '../assets/Wyze Battery Cam Pro black.png';
+import wyzeBatteryCamProWhite from '../assets/Wyze Battery Cam Pro white.png';
+import wyzeCamFloodlightV2Black from '../assets/Wyze Cam Floodlight v2 black.png';
+import wyzeCamFloodlightV2White from '../assets/Wyze Cam Floodlight v2 white.png';
+import wyzeCamPanV3Black from '../assets/Wyze Cam Pan v3 Black.png';
+import wyzeCamPanV3White from '../assets/Wyze Cam Pan v3 white.png';
+import wyzeCamV4Black from '../assets/Wyze Cam v4 black.png';
+import wyzeCamV4Gray from '../assets/Wyze Cam v4 gray.png';
+import wyzeCamV4White from '../assets/Wyze Cam v4 white.png';
+import wyzeDuoCamDoorbell from '../assets/Wyze Duo Cam Doorbell.png';
+import wyzeMicroSd256 from '../assets/Wyze MicroSD Card (256GB).png';
+import wyzeSenseHub from '../assets/Wyze Sense Hub (Required).png';
+import wyzeSenseMotionSensor from '../assets/Wyze Sense Motion Sensor.png';
 import type { BundlePlan, BundleProduct, StepConfig } from '../types/bundle';
 
 export const BUNDLE_STEPS: StepConfig[] = [
@@ -7,8 +19,8 @@ export const BUNDLE_STEPS: StepConfig[] = [
     stepNumber: 1,
     totalSteps: 4,
     title: 'Choose your cameras',
-    nextButtonLabel: 'Next: Choose your sensors',
-    nextStepId: 'sensors',
+    nextButtonLabel: 'Next: Choose your plan',
+    nextStepId: 'plan',
   },
   {
     id: 'plan',
@@ -43,14 +55,14 @@ export const BUNDLE_PRODUCTS: BundleProduct[] = [
     name: 'Wyze Cam v4',
     description: 'The clearest Wyze Cam ever made.',
     visualId: 'cam-v4',
-    imageSrc: wyzeCamV4Image,
+    imageSrc: wyzeCamV4White,
     discountLabel: 'Save 22%',
     unitPrice: 27.98,
     compareAtUnitPrice: 35.98,
     variants: [
-      { id: 'white', label: 'White', swatchHex: '#f1f5f9' },
-      { id: 'gray', label: 'Gray', swatchHex: '#64748b' },
-      { id: 'black', label: 'Black', swatchHex: '#1e293b' },
+      { id: 'white', label: 'White', swatchHex: '#f1f5f9', imageSrc: wyzeCamV4White },
+      { id: 'gray', label: 'Gray', swatchHex: '#64748b', imageSrc: wyzeCamV4Gray },
+      { id: 'black', label: 'Black', swatchHex: '#1e293b', imageSrc: wyzeCamV4Black },
     ],
     defaultVariantId: 'white',
     initialQuantity: 1,
@@ -62,14 +74,15 @@ export const BUNDLE_PRODUCTS: BundleProduct[] = [
     name: 'Wyze Cam Pan v3',
     description: '360° pan and 180° tilt security camera.',
     visualId: 'cam-pan-v3',
+    imageSrc: wyzeCamPanV3White,
     discountLabel: 'Save 12%',
     unitPrice: 34.98,
     compareAtUnitPrice: 39.98,
     bundleUnitPrice: 23.99,
     bundleCompareAtUnitPrice: 28.99,
     variants: [
-      { id: 'white', label: 'White', swatchHex: '#f1f5f9' },
-      { id: 'black', label: 'Black', swatchHex: '#1e293b' },
+      { id: 'white', label: 'White', swatchHex: '#f1f5f9', imageSrc: wyzeCamPanV3White },
+      { id: 'black', label: 'Black', swatchHex: '#1e293b', imageSrc: wyzeCamPanV3Black },
     ],
     defaultVariantId: 'white',
     initialQuantity: 2,
@@ -81,12 +94,13 @@ export const BUNDLE_PRODUCTS: BundleProduct[] = [
     name: 'Wyze Cam Floodlight v2',
     description: '2K floodlight camera with a 160° wide-angle view for your garage.',
     visualId: 'cam-floodlight-v2',
+    imageSrc: wyzeCamFloodlightV2White,
     discountLabel: 'Save 22%',
     unitPrice: 69.98,
     compareAtUnitPrice: 89.98,
     variants: [
-      { id: 'white', label: 'White', swatchHex: '#f1f5f9' },
-      { id: 'black', label: 'Black', swatchHex: '#1e293b' },
+      { id: 'white', label: 'White', swatchHex: '#f1f5f9', imageSrc: wyzeCamFloodlightV2White },
+      { id: 'black', label: 'Black', swatchHex: '#1e293b', imageSrc: wyzeCamFloodlightV2Black },
     ],
     defaultVariantId: 'white',
     initialQuantity: 0,
@@ -98,6 +112,7 @@ export const BUNDLE_PRODUCTS: BundleProduct[] = [
     name: 'Wyze Duo Cam Doorbell',
     description: 'Two cameras. Two views. Double the porch protection.',
     visualId: 'duo-cam-doorbell',
+    imageSrc: wyzeDuoCamDoorbell,
     unitPrice: 69.98,
     initialQuantity: 0,
   },
@@ -109,10 +124,11 @@ export const BUNDLE_PRODUCTS: BundleProduct[] = [
     description:
       'Protect anywhere. See everything in 2.5K HDR. No power outlet or electrician needed.',
     visualId: 'battery-cam-pro',
+    imageSrc: wyzeBatteryCamProWhite,
     unitPrice: 89.98,
     variants: [
-      { id: 'white', label: 'White', swatchHex: '#f1f5f9' },
-      { id: 'black', label: 'Black', swatchHex: '#1e293b' },
+      { id: 'white', label: 'White', swatchHex: '#f1f5f9', imageSrc: wyzeBatteryCamProWhite },
+      { id: 'black', label: 'Black', swatchHex: '#1e293b', imageSrc: wyzeBatteryCamProBlack },
     ],
     defaultVariantId: 'white',
     initialQuantity: 0,
@@ -126,6 +142,7 @@ export const BUNDLE_PRODUCTS: BundleProduct[] = [
     name: 'Wyze Sense Motion Sensor',
     description: 'Detect motion across rooms and hallways with instant alerts.',
     visualId: 'motion-sensor',
+    imageSrc: wyzeSenseMotionSensor,
     unitPrice: 29.99,
     initialQuantity: 2,
   },
@@ -136,6 +153,7 @@ export const BUNDLE_PRODUCTS: BundleProduct[] = [
     name: 'Wyze Sense Hub (Required)',
     description: 'Central hub connecting your sensors to your Wyze security system.',
     visualId: 'sense-hub',
+    imageSrc: wyzeSenseHub,
     unitPrice: 0,
     compareAtUnitPrice: 29.92,
     isFree: true,
@@ -153,6 +171,7 @@ export const BUNDLE_PRODUCTS: BundleProduct[] = [
     name: 'Wyze MicroSD Card (256GB)',
     description: 'Continuous 24/7 local video recording for your Wyze cameras.',
     visualId: 'microsd-256',
+    imageSrc: wyzeMicroSd256,
     unitPrice: 20.98,
     initialQuantity: 2,
   },

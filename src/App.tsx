@@ -7,10 +7,7 @@ import { BundleProvider } from './context/BundleContext';
 export function App() {
   return (
     <BundleProvider>
-      <PageContainer>
-        <StepAccordion />
-        <ReviewPanel />
-      </PageContainer>
+      <PageContainer builder={<StepAccordion />} review={<ReviewPanel />} />
       <ProductInfoModal />
     </BundleProvider>
   );
