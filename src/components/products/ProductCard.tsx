@@ -26,11 +26,10 @@ export function ProductCard({ product, className = '' }: ProductCardProps) {
 
   return (
     <article
-      className={`relative flex flex-col gap-3 rounded-xl bg-white p-3.5 transition-all sm:flex-row sm:items-center ${
-        isSelected
-          ? 'border-2 border-[#5b50ec] shadow-sm'
-          : 'border border-slate-200/90 hover:border-slate-300'
-      } ${className}`}
+      className={`relative flex flex-col gap-3 rounded-xl bg-white p-3.5 transition-all sm:flex-row sm:items-center ${isSelected
+        ? 'border-2 border-[#5b50ec] shadow-sm'
+        : 'border border-slate-200/90 hover:border-slate-300'
+        } ${className}`}
     >
       {product.discountLabel ? (
         <span className="absolute left-3 top-3 z-10 rounded-full bg-[#4f46e5] px-2.5 py-0.5 text-[10px] font-semibold leading-tight text-white">
@@ -49,11 +48,11 @@ export function ProductCard({ product, className = '' }: ProductCardProps) {
       </div>
 
       <div className="flex min-w-0 flex-1 flex-col">
-        <h3 className="text-[14px] font-semibold leading-snug text-slate-900">
+        <h3 className="text-[16px] font-semibold leading-snug text-[#1F1F1F]">
           {product.name}
         </h3>
 
-        <p className="mt-1 text-[11px] leading-[1.45] text-slate-500">
+        <p className="mt-1 text-[12px] leading-[1.45] text-[#1F1F1FBF]">
           {product.description}{' '}
           <button
             type="button"
@@ -79,11 +78,10 @@ export function ProductCard({ product, className = '' }: ProductCardProps) {
                   role="radio"
                   aria-checked={isVariantActive}
                   onClick={() => selectVariant(product.id, variant.id)}
-                  className={`inline-flex items-center gap-1.5 rounded border px-2 py-1 text-[11px] font-medium transition-colors ${
-                    isVariantActive
-                      ? 'border-emerald-600/70 bg-emerald-50/40 text-slate-900'
-                      : 'border-slate-200 bg-white text-slate-700 hover:border-slate-300'
-                  }`}
+                  className={`inline-flex items-center gap-1.5 rounded border text-[#1F1F1F] px-2 py-1 text-[11px] font-normal transition-colors ${isVariantActive
+                    ? 'border-emerald-600/70 bg-emerald-50/40 text-slate-900'
+                    : 'border-slate-200 bg-white text-slate-700 hover:border-slate-300'
+                    }`}
                 >
                   {variant.imageSrc ? (
                     <img
@@ -118,11 +116,11 @@ export function ProductCard({ product, className = '' }: ProductCardProps) {
 
           <div className="flex flex-col items-end leading-tight tabular-nums">
             {product.compareAtUnitPrice !== undefined ? (
-              <span className="text-[11px] font-medium text-rose-500 line-through">
+              <span className="text-[16px] font-normal text-[#D8392B] line-through">
                 {formatCurrency(product.compareAtUnitPrice)}
               </span>
             ) : null}
-            <span className="text-[13px] font-semibold text-slate-900">
+            <span className="text-[16px] font-normal text-[#575757]">
               {product.isFree ? 'FREE' : formatCurrency(product.unitPrice)}
             </span>
           </div>

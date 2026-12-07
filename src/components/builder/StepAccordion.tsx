@@ -65,12 +65,12 @@ function StepSection({
         className="flex w-full items-end justify-between gap-4 text-left"
       >
         <div>
-          <span className="block text-[10px] font-semibold uppercase tracking-wider text-slate-500">
+          <span className="block text-[12px] font-semibold uppercase tracking-wider text-slate-500">
             Step {step.stepNumber} of {step.totalSteps}
           </span>
           <span
             id={`step-heading-${step.id}`}
-            className="mt-1 flex items-center gap-2.5 text-[19px] font-semibold tracking-tight text-slate-900 sm:text-[21px]"
+            className="mt-1 flex items-center gap-2.5 text-[22px] font-semibold tracking-tight text-slate-900 sm:text-[21px]"
           >
             <StepIcon stepId={step.id} />
             {step.title}
@@ -98,11 +98,10 @@ function StepSection({
                     key={plan.id}
                     type="button"
                     onClick={() => selectPlan(plan.id)}
-                    className={`flex flex-col justify-between rounded-xl bg-white p-4 text-left transition-all ${
-                      isPlanSelected
-                        ? 'border-2 border-[#5b50ec] shadow-sm'
-                        : 'border border-slate-200 hover:border-slate-300'
-                    }`}
+                    className={`flex flex-col justify-between rounded-xl bg-white p-4 text-left transition-all ${isPlanSelected
+                      ? 'border-2 border-[#5b50ec] shadow-sm'
+                      : 'border border-slate-200 hover:border-slate-300'
+                      }`}
                   >
                     <div className="flex items-start justify-between gap-3">
                       <div>
@@ -122,11 +121,10 @@ function StepSection({
                         </p>
                       </div>
                       <span
-                        className={`flex h-5 w-5 shrink-0 items-center justify-center rounded-full border ${
-                          isPlanSelected
-                            ? 'border-[#4f46e5] bg-[#4f46e5] text-white'
-                            : 'border-slate-300 bg-white'
-                        }`}
+                        className={`flex h-5 w-5 shrink-0 items-center justify-center rounded-full border ${isPlanSelected
+                          ? 'border-[#4f46e5] bg-[#4f46e5] text-white'
+                          : 'border-slate-300 bg-white'
+                          }`}
                       >
                         {isPlanSelected ? <Check className="h-3 w-3" aria-hidden="true" /> : null}
                       </span>
@@ -169,7 +167,7 @@ function StepSection({
               <button
                 type="button"
                 onClick={() => openStep(step.nextStepId as StepId)}
-                className="rounded-lg border border-[#5b50ec] bg-white px-5 py-2 text-xs font-semibold text-[#4f46e5] transition-colors hover:bg-[#4f46e5] hover:text-white"
+                className="rounded-lg border-[1px] border-[#4E2FD2] px-10 py-2 text-lg font-semibold text-[#4f46e5] transition-colors hover:bg-[#4f46e5] hover:text-white"
               >
                 {step.nextButtonLabel}
               </button>
